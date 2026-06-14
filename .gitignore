@@ -1,0 +1,36 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local outputs and runtime artifacts
+runs/
+logs/
+tmp/
+temp/
+*.log
+
+# Captured or generated media
+videos/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Local editor/OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Keep model artifacts under weights/ tracked intentionally:
+# weights/*.pt
+# weights/*.onnx
